@@ -1,0 +1,233 @@
+body {
+	font-family: 'Open Sans', sans-serif;
+	color: #201b2d;
+	font-size: 15px;
+	padding: 0;
+	margin: 0;
+}
+/*Обнуляющий CSS */
+
+div, p, input, button, form, span, a, ul, li {
+	box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	margin: 0;
+	font-family: 'Ubuntu', sans-serif;
+	font-weight: 900;
+}
+
+p {
+	line-height: 1.65em;
+}
+
+/*Контейнер, который используется во всех блоках для выравнивания контента по ширине*/
+.container {
+    width: 1170px;
+    margin: 0 auto;
+}
+
+/*Первый блок*/
+
+.header {
+    /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#7abcff+0,60abf8+44,4096ee+100;Blue+3D+%2314 */
+	background: #7abcff; /* Old browsers */
+	background: -moz-linear-gradient(top,  #7abcff 0%, #60abf8 44%, #4096ee 100%); /* FF3.6-15 */
+	background: -webkit-linear-gradient(top,  #7abcff 0%,#60abf8 44%,#4096ee 100%); /* Chrome10-25,Safari5.1-6 */
+	background: linear-gradient(to bottom,  #7abcff 0%,#60abf8 44%,#4096ee 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#7abcff', endColorstr='#4096ee',GradientType=0 ); /* IE6-9 */
+	color: #fff;
+    padding-top: 60px;
+	padding-bottom: 140px;
+	color: #fff;
+}
+
+/*Оболочка для контента первого блока*/
+.wrapper {
+    display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+/*Левая часть контента*/
+.offer {
+    width: 700px;
+}
+.title {
+	font-size: 30px;
+	font-weight: bold;
+	line-height: 40px;
+	margin-bottom: 10px;
+	transition: text-shadow 0.4s ease, transform 0.3s ease;
+}
+.title:hover {
+	text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+	transform: translateX(5px);
+}
+
+.title__span {
+	font-size: 48px;
+	letter-spacing: 2px;
+	font-family: 'Ubuntu', sans-serif;
+	font-weight: bold;
+	transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+	display: inline-block;
+}
+
+.offer__text {
+    font-size: 14px;
+	width: 350px;
+	margin-top: 20px;
+	margin-bottom: 40px;
+	font-family: 'Open Sans', sans-serif;
+}
+
+.text {
+	padding: 30px 30px;
+	background-color: coral;
+}
+
+/*Правая часть контента - картинка*/
+.desktop {
+	margin-top: 20px;
+	width: 480px;
+}
+
+/*Кнопка в пером блоке*/
+.btn {
+	width: 220px;
+	height: 55px;
+	color: black;
+	font-size: 16px;
+	font-weight: bold;
+	display: block;
+	text-decoration: none;
+	background-color: #ffd429;
+	padding: 15px 0px;
+	text-align: center;
+	transition: all 0.5s ease;
+	font-family: 'Open Sans', sans-serif;
+}
+
+.btn:hover{
+    background-color: #edc730;
+    cursor: pointer;
+}
+
+.box1 {
+ margin-top: 80px;
+text-align:center;
+ font-size: 12px 
+ }
+ .box2 {
+    display: flex;              
+    justify-content: center;    
+    gap: 30px;                  
+    flex-wrap: wrap;            
+    max-width: 1200px;          
+    margin: 0 auto;            
+    padding: 20px;
+    }
+ .block {
+    flex: 1;                    
+    min-width: 250px;           
+    text-align: center;        
+    padding: 20px;
+	
+}  
+
+.f3 {
+    width: 80px;              
+    height: auto;
+    margin-bottom: 15px;
+    margin-top: 20px;
+	
+}
+.block_title {
+  font-size: 24px;
+  margin: 10px;
+  } 
+.block_title_text {
+font-size: 15px;
+margin: 5px;
+margin-top: 20px;
+color: gray;
+ 
+ }
+ .block_title_text1 {
+font-size: 15px;
+margin: 5px;
+margin-top: 10px;
+color: grey
+ }
+ .block1 {
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0; 
+    margin-top: 170px ;
+    padding: 20px;
+    font-size: 15px
+  }
+  .box3 {
+    max-width: 450px;
+    width: 100%;
+    background-color: #f0f0f0;  
+     font-size: 24px;
+     text-align: center;
+     margin-top: 40px
+    }
+  
+.form {
+  display: block;
+	padding: 30px;
+    }
+.form_box {
+  margin: 15px;
+  justify-content: center;
+  width: 310px;
+	height: 50px;
+	font-weight: bold;
+	display: block;
+	text-align: left;
+    }
+
+.btn1 {
+ margin-left: 15px;
+	width: 310px;
+	height: 50px;
+	color: rgb(0, 0, 0);
+	font-size: 16px;
+	font-weight: bold;
+	display: block;
+	text-decoration: none;
+	background-color: #ffd429;
+	padding: 15px 0px;
+	text-align: center;
+	transition: all 0.5s ease;
+	font-family: 'Open Sans', sans-serif;
+	transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+.btn1:hover {
+    background-color: #edc730;
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    letter-spacing: 2px;
+}
+
+.btn1:active {
+    transform: translateY(0px) scale(0.98);
+}
+.lower {
+    background: #3f9dfc;       
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    }
+.warning {
+font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}

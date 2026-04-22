@@ -1,0 +1,297 @@
+@media (max-width: 768px) {
+    .container {
+        max-width: 540px;
+    }
+    .title {
+        font-size: 24px;
+    }
+    
+    .title__span {
+        font-size: 32px;
+    }
+    
+    .offer__text {
+        font-size: 14px;
+    }
+    
+    .header-img {
+        max-width: 280px;
+    }
+    .f3 {
+        width: 90px;
+    }
+    .header {
+        padding: 40px 0 50px;
+    }
+    .box1 {
+        margin-bottom: 30px;
+    }
+    .box2 {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .block {
+        min-width: 100%;
+        width: 100%;
+    }
+     .block1 {
+        padding: 50px 15px;
+    }
+    .box1 h1 {
+        font-size: 28px;
+    }
+   .btn {
+        width: 100%;
+        min-height: 48px;
+    }
+   .btn1 {
+        min-height: 48px;
+    }
+   .form {
+        padding: 25px 20px;
+    }
+  .box3 h2 {
+        font-size: 24px;
+    }
+}
+@media (max-width: 992px) {
+    .container {
+        max-width: 720px;
+    }
+     .title {
+        font-size: 26px;
+    }
+    .title__span {
+        font-size: 38px;
+    }
+    .wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+   .offer {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+   .offer__text {
+        max-width: 100%;
+    }
+   .header-img {
+        max-width: 350px;
+    }
+   .header {
+        padding: 50px 0 70px;
+    }
+   .box2 {
+        gap: 30px;
+    }
+    .block {
+        min-width: calc(50% - 30px);
+        flex: 0 1 calc(50% - 30px);
+    }
+    .f3 {
+        width: 80px;
+    }
+  .block_title {
+        font-size: 20px;
+    }
+  .btn {
+        width: 200px;
+        padding: 12px 0;
+    }
+    .btn1 {
+        padding: 12px;
+        font-size: 16px;
+    }
+}
+
+@media  (max-width: 1200px) {
+    .container {
+        max-width: 960px;
+    }
+   .title {
+        font-size: 28px;
+    }
+   .title__span {
+        font-size: 42px;
+    }
+    .header-img {
+        max-width: 400px;
+    }
+     .block_title {
+        font-size: 22px;
+    }
+}
+/* ========== СТИЛИ ДЛЯ ФОРМЫ ТАКСИ (ПО ЦЕНТРУ) ========== */
+.taxi-form-wrapper {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 60px 20px;
+    margin: 40px 0;
+}
+
+.taxi-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+
+.taxi-card:hover {
+    transform: translateY(-5px);
+}
+
+.taxi-card-header {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.taxi-card-header h3 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.taxi-card-body {
+    padding: 35px;
+}
+
+/* Стили для полей формы */
+.taxi-card-body .form-control,
+.taxi-card-body .form-select {
+    border-radius: 10px;
+    border: 2px solid #e0e0e0;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+
+.taxi-card-body .form-control:focus,
+.taxi-card-body .form-select:focus {
+    border-color: #f5576c;
+    box-shadow: 0 0 0 0.2rem rgba(245, 87, 108, 0.25);
+}
+
+.taxi-card-body .form-label {
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* Кнопка отправки */
+.btn-submit {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.btn-submit:active {
+    transform: translateY(0);
+}
+
+/* Карточка результата */
+.result-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    margin-top: 30px;
+}
+
+.result-card-header {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    color: white;
+    padding: 15px 20px;
+}
+
+.result-card-body {
+    padding: 20px;
+}
+
+/* ========== СТАТУСЫ ВАЛИДАЦИИ ========== */
+.is-valid {
+    border-color: #28a745 !important;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%2328a745' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 20px;
+}
+
+.is-invalid {
+    border-color: #dc3545 !important;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23dc3545'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 20px;
+}
+
+.invalid-feedback {
+    font-size: 13px;
+    margin-top: 5px;
+    color: #dc3545;
+}
+
+/* ========== КНОПКИ ДЕЙСТВИЙ ========== */
+.action-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ========== ИЗМЕНЕНИЕ ФОНА ФОРМЫ ЗВОНКА ========== */
+.bg-highlight {
+    background: linear-gradient(135deg, #ffe6f0 0%, #ffd4e5 100%) !important;
+    border: 3px solid #ff6b9d !important;
+    border-radius: 30px !important;
+    transition: all 0.3s ease;
+    padding: 30px !important;
+    box-shadow: 0 15px 35px rgba(255, 107, 157, 0.2);
+}
+
+/* ========== АДАПТАЦИЯ ДЛЯ СТАРОЙ ФОРМЫ ========== */
+.form_box.is-invalid {
+    border-color: #dc3545;
+}
+
+.form_box.is-valid {
+    border-color: #28a745;
+}
+
+/* ========== АНИМАЦИИ ========== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.result-card-body {
+    animation: fadeIn 0.5s ease;
+}
